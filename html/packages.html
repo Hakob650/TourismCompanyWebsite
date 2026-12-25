@@ -42,14 +42,15 @@
         <!-- Filters Form -->
         <aside id="filters-panel">
             <h2>Filters</h2>
-            <form action="#" method="get">
+            <form id="package-search-form" action="./packages.html" method="get">
                 <fieldset>
                     <legend>Filter packages</legend>
 
-                    <p>
+                    <div class="package-search-field">
                         <label for="search-pkg">Search:</label>
-                        <input type="text" id="search-pkg" name="search-pkg" placeholder="Search packages...">
-                    </p>
+                        <input type="text" id="search-pkg" name="search-pkg"
+                            placeholder="Search packages...">
+                    </div>
 
                     <p><strong>Destination</strong></p>
                     <p>
@@ -123,7 +124,7 @@
             </article>
 
             <!-- Pagination -->
-            <p>
+            <p id="packages-pagination">
                 Pages:
                 <a href="#top">1</a>
                 <a href="#top">2</a>
@@ -150,6 +151,14 @@
         <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Social page</a></p>
         <p><small>© 2026 All rights reserved.</small></p>
     </footer>
+
+    <dialog id="package-not-found" aria-labelledby="package-not-found-title">
+        <h2 id="package-not-found-title">Package not found</h2>
+        <p>No matching tour package was found.</p>
+        <button id="close-not-found" type="button">Close</button>
+    </dialog>
+
+    <script src="../JS/packages-search.js"></script>
 
 </body>
 </html>
