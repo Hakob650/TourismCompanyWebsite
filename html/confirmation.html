@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmation — Booking confirmed</title>
+    <meta name="description" content="Booking confirmation page with booking reference, package details, and summary table">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="top">
+        <p><strong>Logo</strong></p>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./packages.html">Packages</a></li>
+                <li><a href="./package.html">Package</a></li>
+                <li><a class="active" aria-current="page" href="./booking.html">Booking</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="./booking.html">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Breadcrumb and Confirmation Message -->
+        <section id="confirmation-header">
+            <p><a href="./index.html">Home</a> / <a href="./booking.html">Booking</a> / Confirmation</p>
+            <p><strong>&#10003;</strong></p>
+            <h1>Thank you, [NAME]</h1>
+            <p><em>[Confirmation message]</em></p>
+        </section>
+
+        <hr>
+
+        <!-- Booking Summary -->
+        <section id="booking-summary">
+            <h2>Booking summary</h2>
+
+            <table>
+                <caption>Booking summary details</caption>
+                <colgroup>
+                    <col>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Field</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Booking reference</td>
+                        <td>[REF]</td>
+                    </tr>
+                    <tr>
+                        <td>Package</td>
+                        <td><strong>Package name</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Date</td>
+                        <td>[DATE]</td>
+                    </tr>
+                    <tr>
+                        <td>Guests</td>
+                        <td>[N]</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td><strong>Total price</strong></td>
+                        <td><strong>70,000 AMD</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <p>
+                <a href="./index.html">Back to home</a>
+                <a href="./packages.html">View packages</a>
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Contact</h3>
+        <address>
+            [Contact information]<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+37410000000">+374 10 000 000</a>
+        </address>
+        <h3>Packages</h3>
+        <p><a href="./packages.html">Tour packages</a></p>
+        <h3>Social media</h3>
+        <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Social page</a></p>
+        <p><small>© 2026 All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>

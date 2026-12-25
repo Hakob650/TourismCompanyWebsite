@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Sign in to see your bookings and saved tour packages.">
+  <title>Sign in</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+  <header id="top">
+    <p><strong>Logo</strong></p>
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./packages.html">Packages</a></li>
+        <li><a href="./package.html">Package</a></li>
+        <li><a href="./booking.html">Booking</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+        <li><a href="./reviews.html">Reviews</a></li>
+        <li><a href="./partners.html">Partners</a></li>
+        <li class="nav-book"><a href="./booking.html">Book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <p class="crumbs"><a href="./index.html">Home</a> / Sign in</p>
+    <h1>Sign in</h1>
+
+    <hr>
+
+    <section id="signin-section">
+      <div class="box">
+        <form action="#" method="post">
+          <label for="email">Email: *</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="password">Password: *</label>
+          <input type="password" id="password" name="password" minlength="8" required>
+          <small class="password-hint">Use at least 8 characters.</small>
+
+          <div class="signin-options">
+            <label class="check">
+              <input type="checkbox" name="remember"> Remember me
+            </label>
+            <a href="./forgot-password.html">Forgot password?</a>
+          </div>
+
+          <p class="actions">
+            <button class="btn" type="submit">Sign in</button>
+          </p>
+        </form>
+
+        <div class="signin-divider"><span>or</span></div>
+        <button class="btn gray signin-google" type="button">Continue with Google</button>
+      </div><aside class="side">
+        <p>New here? <a href="./sign-up.html">Create an account</a></p>
+      </aside>
+    </section>
+
+    <hr>
+  </main>
+
+  <footer>
+    <div class="footer-column">
+      <h3>Contact</h3>
+      <address>Address: Yerevan, Abovyan St. 10<br>Email: <a href="mailto:info@example.com">info@example.com</a><br>Phone: <a href="tel:+37400000000">+374 00 000000</a></address>
+    </div>
+    <div class="footer-column">
+      <h3>Packages</h3>
+      <p><a href="./packages.html">Tour packages</a></p>
+    </div>
+    <div class="footer-column">
+      <h3>Social media</h3>
+      <p><a href="https://www.instagram.com/">Instagram</a> <a href="https://www.facebook.com/">Facebook</a></p>
+    </div>
+    <p><small>© 2026 Smart Travel. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>

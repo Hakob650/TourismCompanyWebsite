@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travels and tour packages - Home</title>
+    <meta name="description" content="Online booking of tour packages, photos and reviews">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="home-page">
+    <!--Page header and navigation-->
+    <header id="top">
+        <p><strong>Logo</strong></p>
+        <nav>
+            <ul>
+                <li><a class="active" aria-current="page" href="#top">Home</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a href="./packages.html">Packages</a></li>
+                <li><a href="./package.html">Package</a></li>
+                <li><a href="./gallery.html">Photos</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="./booking.html">Book</a></li>
+                </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!--Main content-->
+    <main>
+        <!--Main banner-->
+        <section class="hero">
+            <h1>Find your next journey</h1>
+            <p>
+                Discover historical places and lakeside vacation.
+                <q>Traveling is the only thing that you buy, but it makes you richer.</q>
+            </p>
+            <img src="../images/sevan1.jpg" alt="Sevanavank and lake Sevan">
+        </section>
+
+        <hr>
+
+        <!--1.Online booking-->
+        <section id="booking">
+            <h2>Online booking</h2>
+            <form action="./booking.html" method="get">
+                <fieldset>
+                    <legend class="booking-form-title">Search data</legend>
+
+                    <p>
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" name="description" 
+                        value="Sevan" list="destinations-list">
+                        <datalist id="destinations-list">
+                            <option value="Sevan">
+                            <option value="Dilijan">
+                            <option value="Tatev">
+                        </datalist>
+                    </p>
+
+                    <p>
+                        <label for="travel-date">Date</label>
+                        <input type="text" id="travel-date" 
+                        name="travel-date" value="03/04/2027">
+                    </p>
+
+                    <p>
+                        <label for="guests">Count of guests</label>
+                        <input type="number" id="guests"
+                        name="guests" value="2">
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Search">
+                        <input type="reset" value="Reset">
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <!--2.Tour packages-->
+        <section id="packages">
+            <h2>Tour packages</h2>
+
+            <p>Filters</p>
+            <ul>
+                <li>
+                    Direction
+                    <ol>
+                        <li>Sevan</li>
+                        <li>Gegharkunik</li>
+                    </ol>
+                </li>
+
+                <li>Duration: 1-3 days</li>
+                <li>Price: <del>65,000AMD</del><ins>55,000AMD</ins></li>
+            </ul>
+
+            <article>
+                <h3>Lake Sevan: Hayravank & Sevanavank Monasteries</h3>
+                <img src="../images/sevan1.jpg" alt="View of Sevanavank">
+                <p><em>Private 6–7 hour tour of Lake Sevan and historic monasteries</em></p>
+                <div class="package-card-footer">
+                    <p><strong>Price: </strong>35,000AMD</p>
+                    <p><a href="./booking.html">Detailed</a></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Tour package 2 - Lakeside vacation</h3>
+                <img src="../images/sevan2.jpg" alt="Shore of Lake Sevan">
+                <p><em>Relaxing by the lakeside and tasting local cuisine</em></p>
+                <div class="package-card-footer">
+                    <p><strong>Price: </strong>55,000AMD</p>
+                    <p><a href="./booking.html">Detailed</a></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Tour package 3 - Historical-Cultural Route</h3>
+                <img src="../images/sevan3.jpg" alt="Stone Church">
+                <p><em>Introduction to Medieval Architecture</em></p>
+                <div class="package-card-footer">
+                    <p><strong>Price: </strong>48,000AMD</p>
+                    <p><a href="./booking.html">Detailed</a></p>
+                </div>
+            </article>
+
+            <!--Tour package comparison table-->
+            <table>
+                <caption>Comparison of tour packages</caption>
+                <colgroup>
+                    <col>
+                    <col>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Package</th>
+                        <th>Duration</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lake Sevan monastery route</td>
+                        <td>6–7 hours</td>
+                        <td>35,000AMD</td>
+                    </tr>
+                    <tr>
+                        <td>Lakeside vacation</td>
+                        <td>2 days</td>
+                        <td>55,000AMD</td>
+                    </tr>
+                    <tr>
+                        <td>Historical-Cultural Route</td>
+                        <td>2 days</td>
+                        <td>48,000AMD</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!--3.Photos and Videos-->
+        <section id="gallery">
+            <h2>Photos and videos</h2>
+            <p>
+                <img src="../images/sevan3.jpg" alt="Main church">
+                <img src="../images/sevan1.jpg" alt="Sevanavank against the 
+                backdrop of the lake">
+                <img src="../images/sevan2.jpg" alt="Landscape of Sevan">
+            </p>
+        </section>
+
+        <hr>
+
+        <!--4.User reviews-->
+        <section id="reviews">
+            <h2>User reviews</h2>
+            <p><strong>Average rating: </strong>0.0<small>(Review count: 0)</small></p>
+
+            <blockquote>
+                <p>It was a wonderful trip—well-organized and relaxed.</p>
+            </blockquote>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Leave review</legend>
+
+                    <p>
+                        <label for="reviewer-name">Name: </label>
+                        <input type="text" id="reviewer-name" name="reviewer-name">
+                    </p>
+
+                    <p>
+                        <label for="reviewer-email">Email: </label>
+                        <input type="email" id="reviewer-email" name="reviewer-email">
+                    </p>
+
+                    <p>
+                        <label for="review-comment">Feedback: </label><br>
+                        <textarea id="review-comment" name="review-comment" 
+                        rows="4" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="agree" value="yes"> I completely agree with the terms
+                        </label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Send feedback</button>
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+
+        <!--Partners and Sidebar content-->
+        <section id="partners">
+            <h2>Our partners</h2>
+            <dl>
+                <dt>Partner 1</dt>
+                <dd>Transportation Services</dd>
+                <dt>Partner 2</dt>
+                <dd>Hotel Services</dd>
+                <dt>Partner 3</dt>
+                <dd>Union of Tour Guides</dd>
+            </dl>
+        </section>
+
+        <aside>
+            <h3>Useful information</h3>
+            <p>In case of questions, you can contact us.</p>
+        </aside>
+    </main>
+
+    <hr>
+
+    <!--Footer-->
+    <footer>
+        <h2>Contact</h2>
+        <address>
+            Address: Yerevan, Abovyan St. 10<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+37410000000">+374 10 000 000</a>
+        </address>
+        <p><small>© 2026 All rights reserved.</small></p>
+    </footer>
+</body>  
+</html>

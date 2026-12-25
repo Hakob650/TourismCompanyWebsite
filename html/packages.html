@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tour packages — Packages</title>
+    <meta name="description" content="Browse and filter tour packages with prices, durations, and details">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="packages-page">
+
+    <!-- Header and Navigation -->
+    <header id="top">
+        <p><strong>Logo</strong></p>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a class="active" aria-current="page" href="./packages.html">Packages</a></li>
+                <li><a href="./package.html">Package</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="./booking.html">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Breadcrumb and Page Title -->
+        <section>
+            <p><a href="./index.html">Home</a> / Packages</p>
+            <h1>Tour packages</h1>
+            <p><strong>Filters</strong> — [N] packages found | Sort: Popular</p>
+        </section>
+
+        <hr>
+
+        <!-- Filters Form -->
+        <aside id="filters-panel">
+            <h2>Filters</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Filter packages</legend>
+
+                    <p>
+                        <label for="search-pkg">Search:</label>
+                        <input type="text" id="search-pkg" name="search-pkg" placeholder="Search packages...">
+                    </p>
+
+                    <p><strong>Destination</strong></p>
+                    <p>
+                        <label><input type="checkbox" name="dest" value="all" checked> All</label><br>
+                        <label><input type="checkbox" name="dest" value="option1"> Option</label><br>
+                        <label><input type="checkbox" name="dest" value="option2"> Option</label><br>
+                        <label><input type="checkbox" name="dest" value="option3"> Option</label>
+                    </p>
+
+                    <p><strong>Duration</strong></p>
+                    <p>
+                        <label><input type="checkbox" name="dur" value="option1"> Option</label><br>
+                        <label><input type="checkbox" name="dur" value="option2"> Option</label>
+                    </p>
+
+                    <p>
+                        <label for="price-range">Price:</label>
+                        <input type="number" id="price-range" name="price-range" min="0" step="1000">
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Apply">
+                        <input type="reset" value="Reset">
+                    </p>
+                </fieldset>
+            </form>
+        </aside>
+
+        <!-- Tour Packages Cards -->
+        <section id="packages-list">
+            <h2>Available packages</h2>
+
+            <article>
+                <h3>Lake Sevan: Hayravank &amp; Sevanavank Monasteries</h3>
+                <img src="../images/pkg_card1.jpg" alt="Sevanavank church overlooking Lake Sevan">
+                <p><em>Private tour · 6–7 hours</em></p>
+                <div class="package-card-footer">
+                    <p><strong>35,000 AMD</strong></p>
+                    <p><a href="./package.html">Details</a></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Sevan Lakeside Escape</h3>
+                <img src="../images/pkg_card2.jpg" alt="Stone church on a hill by the lake">
+                <p><em>2 days · Lakeside stay and local cuisine</em></p>
+                <div class="package-card-footer">
+                    <p><strong>55,000 AMD</strong></p>
+                    <p><a href="./package.html">Details</a></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Historical-Cultural Route</h3>
+                <img src="../images/pkg_card3.jpg" alt="Historic stone church with lake view">
+                <p><em>2 days · Medieval monasteries and architecture</em></p>
+                <div class="package-card-footer">
+                    <p><strong>48,000 AMD</strong></p>
+                    <p><a href="./package.html">Details</a></p>
+                </div>
+            </article>
+
+            <article>
+                <h3>Complete Armenia Discovery</h3>
+                <img src="../images/pkg_card4.jpg" alt="Medieval stone church architecture">
+                <p><em>3 days · Sevan, monasteries and cultural sites</em></p>
+                <div class="package-card-footer">
+                    <p><strong>75,000 AMD</strong></p>
+                    <p><a href="./package.html">Details</a></p>
+                </div>
+            </article>
+
+            <!-- Pagination -->
+            <p>
+                Pages:
+                <a href="#top">1</a>
+                <a href="#top">2</a>
+                <a href="#top">3</a>
+                <a href="#top">Next</a>
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Contact</h3>
+        <address>
+            [Contact information]<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+37410000000">+374 10 000 000</a>
+        </address>
+        <h3>Packages</h3>
+        <p><a href="./packages.html">All tour packages</a></p>
+        <h3>Social media</h3>
+        <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Social page</a></p>
+        <p><small>© 2026 All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>

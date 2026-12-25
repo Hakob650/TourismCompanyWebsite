@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery — Photos and videos</title>
+    <meta name="description" content="Photo and video gallery with filters and viewer section">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header id="top">
+        <p><strong>Logo</strong></p>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./packages.html">Packages</a></li>
+                <li><a href="./package.html">Package</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a class="active" aria-current="page" href="./gallery.html">Gallery</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="./booking.html">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Breadcrumb and Section Title -->
+        <section id="gallery-top">
+            <p><a href="./index.html">Home</a> / Gallery</p>
+            <h1>Photos and videos</h1>
+
+            <p>Filters:</p>
+            <ul>
+                <li>All</li>
+                <li>Photos</li>
+                <li>Videos</li>
+                <li>
+                    Destination
+                    <ol>
+                        <li>Sevan</li>
+                        <li>Gegharkunik</li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Photos and Videos Grid -->
+        <section id="media-items">
+            <h2>Media items</h2>
+
+            <article>
+                <h3>Featured video / photo</h3>
+                <img src="../images/gallery_featured.jpg" alt="Sevanavank monastery video preview">
+                <p><em>Video</em></p>
+            </article>
+
+            <article>
+                <h3>Sevanavank view 1</h3>
+                <img src="../images/gallery_item1.jpg" alt="Monastery overlooking Lake Sevan">
+            </article>
+
+            <article>
+                <h3>Sevanavank view 2</h3>
+                <img src="../images/gallery_item2.jpg" alt="Church on the hill by the lake">
+            </article>
+
+            <article>
+                <h3>Stone church</h3>
+                <img src="../images/gallery_item3.jpg" alt="Ancient stone church architecture">
+            </article>
+
+            <article>
+                <h3>Peninsula view</h3>
+                <img src="../images/gallery_item4.jpg" alt="Sevan peninsula and water">
+            </article>
+
+            <p>
+                <a href="#viewer-section">Load more</a>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Viewer Section -->
+        <section id="viewer-section">
+            <h2>Viewer: opens when a photo or video is clicked</h2>
+            <p>
+                <a href="#media-items">&lt;</a>
+                <img src="../images/gallery_item1.jpg" alt="Selected gallery photo in viewer">
+                <a href="#media-items">&gt;</a>
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Contact</h3>
+        <address>
+            [Contact information]<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+37410000000">+374 10 000 000</a>
+        </address>
+        <h3>Packages</h3>
+        <p><a href="./packages.html">Tour packages</a></p>
+        <h3>Social media</h3>
+        <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Social page</a></p>
+        <p><small>© 2026 All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>

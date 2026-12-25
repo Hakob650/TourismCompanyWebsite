@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Package — Package name</title>
+    <meta name="description" content="Tour package details, gallery, itinerary, included services, reviews, and booking form">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="package-page">
+
+    <!-- Header and Navigation -->
+    <header id="top">
+        <p><strong>Logo</strong></p>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./packages.html">Packages</a></li>
+                <li><a class="active" aria-current="page" href="./package.html">Package</a></li>
+                <li><a href="./booking.html">Booking</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="#package-booking">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Breadcrumb and Package Title -->
+        <section>
+            <p><a href="./index.html">Home</a> / <a href="./packages.html">Packages</a> / Lake Sevan monasteries</p>
+            <h1>Lake Sevan: Hayravank &amp; Sevanavank Monasteries</h1>
+        </section>
+
+        <hr>
+
+        <!-- 1. Gallery -->
+        <section id="package-gallery">
+            <h2>Gallery</h2>
+            <p>
+                <img src="../images/pkg_card1.jpg" alt="Main package view">
+            </p>
+            <p>
+                <img src="../images/pkg_card2.jpg" alt="Package view 1">
+                <img src="../images/pkg_card3.jpg" alt="Package view 2">
+                <img src="../images/pkg_card4.jpg" alt="Package view 3">
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Price and 1. Booking -->
+        <aside id="package-booking">
+            <h2>35,000 AMD</h2>
+            <h3>Booking</h3>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Booking details</legend>
+
+                    <p>
+                        <label for="pkg-date">Date:</label>
+                        <input type="text" id="pkg-date" name="pkg-date" value="03 / 04 / 2026">
+                    </p>
+
+                    <p>
+                        <label for="pkg-guests">Guests:</label>
+                        <input type="number" id="pkg-guests" name="pkg-guests" value="2">
+                    </p>
+
+                    <p>
+                        <label for="pkg-name">Name:</label>
+                        <input type="text" id="pkg-name" name="pkg-name">
+                    </p>
+
+                    <p>
+                        <label for="pkg-phone">Phone:</label>
+                        <input type="text" id="pkg-phone" name="pkg-phone">
+                    </p>
+
+                    <p>
+                        <strong>Total price:</strong> 70,000 AMD
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Book now">
+                        <input type="reset" value="Reset">
+                    </p>
+                </fieldset>
+            </form>
+        </aside>
+
+        <hr>
+
+        <!-- Itinerary -->
+        <section id="package-itinerary">
+            <h2>Itinerary</h2>
+            <dl>
+                <dt>Day 1</dt>
+                <dd>[Tour details]</dd>
+                <dt>Day 2</dt>
+                <dd>[Tour details]</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <!-- 1. Included services -->
+        <section id="package-services">
+            <h2>Included services</h2>
+            <ul>
+                <li>Guide</li>
+                <li>Meals</li>
+                <li>Hotel</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- 1. Reviews -->
+        <section id="package-reviews">
+            <h2>Reviews</h2>
+
+            <article>
+                <h3>[Traveler name]</h3>
+                <p><strong>Rating:</strong> 5 / 5</p>
+                <p>[Review text]</p>
+            </article>
+
+            <article>
+                <h3>[Traveler name]</h3>
+                <p><strong>Rating:</strong> 5 / 5</p>
+                <p>[Review text]</p>
+            </article>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Contact</h3>
+        <address>
+            [Contact information]<br>
+            Email: <a href="mailto:info@example.com">info@example.com</a><br>
+            Phone: <a href="tel:+37410000000">+374 10 000 000</a>
+        </address>
+        <h3>Packages</h3>
+        <p><a href="./packages.html">All tour packages</a></p>
+        <h3>Social media</h3>
+        <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Social page</a></p>
+        <p><small>© 2026 All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book online</title>
+    <meta name="description" content="Book a tour package">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="booking-page">
+    <header id="top">
+        <p class="logo"><strong>Logo</strong></p>
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./packages.html">Packages</a></li>
+                <li><a class="active" aria-current="page" href="./booking.html">Booking</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./reviews.html">Reviews</a></li>
+                <li><a href="./partners.html">Partners</a></li>
+                <li class="nav-book"><a href="./booking.html">Book</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="booking-main">
+        <p class="booking-crumbs"><a href="./index.html">Home</a> / <span>Booking</span></p>
+        <h1>Book online</h1>
+
+        <div class="booking-layout">
+            <form class="booking-form" action="./confirmation.html" method="get">
+                <label for="booking-package">Package</label>
+                <select id="booking-package" name="package">
+                    <option value="Lake Sevan: Hayravank &amp; Sevanavank Monasteries" data-price="35000">Lake Sevan: Hayravank &amp; Sevanavank Monasteries</option>
+                    <option value="Lakeside vacation" data-price="55000">Lakeside vacation</option>
+                    <option value="Historical-Cultural Route" data-price="48000">Historical-Cultural Route</option>
+                </select>
+
+                <div class="booking-fields">
+                    <div>
+                        <label for="booking-date">Date</label>
+                        <input type="date" id="booking-date" name="date">
+                    </div>
+                    <div>
+                        <label for="booking-guests">Guests</label>
+                        <input type="number" id="booking-guests" name="guests" min="1" value="2">
+                    </div>
+                    <div>
+                        <label for="booking-name">Full name</label>
+                        <input type="text" id="booking-name" name="name" autocomplete="name">
+                    </div>
+                    <div>
+                        <label for="booking-email">Email</label>
+                        <input type="email" id="booking-email" name="email" autocomplete="email">
+                    </div>
+                </div>
+
+                <label for="booking-phone">Phone</label>
+                <input type="tel" id="booking-phone" name="phone" autocomplete="tel">
+
+                <label for="booking-notes">Notes</label>
+                <textarea id="booking-notes" name="notes" rows="5"></textarea>
+
+                <label class="booking-terms">
+                    <input type="checkbox" name="terms" required>
+                    I agree to the booking terms
+                </label>
+
+                <div class="booking-actions">
+                    <a class="booking-back" href="./packages.html">Back</a>
+                    <button class="booking-confirm" type="submit">Confirm booking</button>
+                </div>
+            </form>
+
+            <aside class="order-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Order summary</h2>
+                <img src="../images/sevan1.jpg" alt="Sevanavank monastery beside Lake Sevan">
+                <h3 id="summary-package">Package name</h3>
+                <dl>
+                    <div>
+                        <dt>Date <small>(Tour date(s))</small></dt>
+                        <dd id="summary-date">[DATE]</dd>
+                    </div>
+                    <div>
+                        <dt>Guests</dt>
+                        <dd id="summary-guests">[N]</dd>
+                    </div>
+                    <div class="summary-total">
+                        <dt>Total price</dt>
+                        <dd id="summary-price">[PRICE]</dd>
+                    </div>
+                </dl>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
