@@ -4,6 +4,7 @@ const packagesList = document.getElementById('packages-list');
 const packageCards = Array.from(packagesList.querySelectorAll('article'));
 const pagination = document.getElementById('packages-pagination');
 const notFoundMessage = document.getElementById('package-not-found-message');
+const notFoundQuery = document.getElementById('not-found-query');
 
 function filterPackages(query) {
     const normalizedQuery = query.trim().toLowerCase();
@@ -20,6 +21,9 @@ function filterPackages(query) {
 
     pagination.hidden = visibleCount === 0;
     notFoundMessage.hidden = normalizedQuery === '' || visibleCount !== 0;
+    if (!notFoundMessage.hidden) {
+        notFoundQuery.textContent = query.trim();
+    }
     return visibleCount;
 }
 
