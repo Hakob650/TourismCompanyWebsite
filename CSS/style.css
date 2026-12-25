@@ -3090,6 +3090,19 @@ body.partners-page > footer {
   -moz-appearance: textfield;
 }
 
+.package-search-field {
+  position: relative;
+}
+
+.package-not-found-message {
+  padding: 0.75rem 1rem;
+  border: 1px solid #93193b;
+  border-radius: 4px;
+  background: #fff;
+  color: #93193b;
+  font-weight: bold;
+}
+
 #filters-panel input[type="number"]::-webkit-inner-spin-button,
 #filters-panel input[type="number"]::-webkit-outer-spin-button {
   margin: 0;
