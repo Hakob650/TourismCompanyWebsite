@@ -3099,8 +3099,16 @@ body.partners-page > footer {
   border: 1px solid #93193b;
   border-radius: 4px;
   background: #fff;
+}
+
+.package-not-found-message h3 {
+  margin: 0 0 0.35rem;
   color: #93193b;
-  font-weight: bold;
+  font-size: 20px;
+}
+
+.package-not-found-message p {
+  margin: 0;
 }
 
 #filters-panel input[type="number"]::-webkit-inner-spin-button,
